@@ -1,5 +1,11 @@
 # IoT Smart Home Automation using ESP32 and Blynk
 
+## Review the project
+
+**Review remote switching.** Start with the circuit image and the firmware. In a bench demo, toggle a Blynk control and compare the app state with the connected test load. Running it requires the documented hardware and a local Blynk configuration.
+
+[Circuit image](circuit_image%20%283%29.png) · [Firmware](firmware/)
+
 A professional-grade Internet of Things (IoT) home automation system designed to control household appliances (simulated via AC light bulbs) remotely through a smartphone. The system leverages an ESP32 microcontroller, a multi-channel mechanical relay isolation module, and the Blynk IoT cloud platform for secure, real-time wireless control over Wi-Fi.
 
 ---
